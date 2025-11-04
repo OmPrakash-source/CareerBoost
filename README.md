@@ -18,16 +18,17 @@ Built with **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**, it aims to
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
-| PHP | Backend logic and server-side scripting |
-| MySQL | Database for user info and uploads |
-| HTML5 / CSS3 | Frontend structure and styling |
-| JavaScript | Dynamic page behavior |
-| Bootstrap | Responsive UI design |
+|-------------|----------|
+| **PHP** | Backend logic and server-side scripting |
+| **MySQL** | Database for user info and uploads |
+| **HTML5 / CSS3** | Frontend structure and styling |
+| **JavaScript** | Dynamic page behavior |
+| **Bootstrap** | Responsive UI design |
 
 ---
 
 ## ⚙️ Setup & Installation
 
-1. Clone the repository:
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/OmPrakash-source/CareerBoost.git
